@@ -128,7 +128,21 @@ The simulation updates projectile movement frame-by-frame using numerical integr
 
 The initial velocity is calculated using the launch angle.
 
-```text
+```text```
 vx = velocity × cos(angle)
 
 vy = velocity × sin(angle)
+
+# 📸 Screenshots
+
+## Main Menu
+
+![Main Menu](MainMenu.png)
+
+## Physics Sandbox
+
+![Sandbox](Physics.png)
+
+## Projectile Simulation
+
+![Projectile Physics](GamePlay.png)
