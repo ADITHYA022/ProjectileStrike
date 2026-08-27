@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Projecti.2e48535e\\x64\\Debug\\main.obj",
+            "outputs": [
+                "Projecti.2e48535e\\x64\\Debug\\main.cpp.obj.dt.module.json",
+                "Projecti.2e48535e\\x64\\Debug\\main.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
